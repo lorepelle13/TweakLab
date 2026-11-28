@@ -1,4 +1,3 @@
-Ecco il testo aggiornato con TweakLab al posto di Gester e 1.0 al posto di 2.4.1:
 TweakLab — iOS 27.x sandbox escape + MobileGestalt editor
 Open source, MIT licensed and free for everyone. TweakLab is not limited to testers, a private group or an allowlist. Anyone can use, study, modify, redistribute and ship the MobileGestalt editor under the MIT license.
 Supported: iOS 27.0.1 – 27.2 (primary target 27.2 / 24B115).
